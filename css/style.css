@@ -235,28 +235,6 @@ body {
   min-height: 2.55em;
 }
 
-.btn-tab-beranda {
-  border: 1px solid #dee2e6;
-  background-color: #ffffff;
-  color: #495057;
-  font-size: 0.82rem;
-  font-weight: 600;
-  padding: 6px 14px;
-  border-radius: 999px;
-  transition: all 0.15s ease;
-}
-
-.btn-tab-beranda:hover {
-  border-color: var(--robetech-orange);
-  color: var(--robetech-orange);
-}
-
-.btn-tab-beranda.active {
-  background-color: var(--robetech-orange);
-  border-color: var(--robetech-orange);
-  color: #ffffff;
-}
-
 .detail-img-wrap {
   position: relative;
   aspect-ratio: 1 / 1;
