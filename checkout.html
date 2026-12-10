@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - RobeTech Aksesoris</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="assets/img/logo.svg" alt="Logo RobeTech Aksesoris" width="28" height="28" class="me-2">
+        <span class="small fw-bold" style="letter-spacing: 0.08em;">ROBETECH</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto align-items-lg-center gap-lg-4">
+          <li class="nav-item">
+            <a class="nav-link nav-minimal" href="index.html">BERANDA</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-minimal" href="produk.html">PRODUK</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-minimal" href="tentang.html">TENTANG</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-minimal" href="kontak.html">KONTAK</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center gap-2 mt-2 mt-lg-0">
+          <a href="produk.html#cari-produk" class="nav-icon-btn" title="Cari Produk" aria-label="Cari Produk">
+            <i class="bi bi-search"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="hero-banner py-4 border-bottom">
+    <div class="container">
+      <h1 class="h2 fw-bold mb-1">Checkout <span class="text-orange">Cepat</span></h1>
+      <p class="text-secondary mb-0">Pilih produk, isi data pengiriman, dan pesanan langsung diproses tanpa ribet.</p>
+    </div>
+  </section>
+
+  <!-- Main Checkout Content -->
+  <main class="py-5 flex-grow-1">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Kolom Kiri: Form Checkout -->
+        <div class="col-lg-7">
+          <div class="card border shadow-sm">
+            <div class="card-header bg-white py-3">
+              <h5 class="fw-bold mb-0">
+                <i class="bi bi-receipt-cutoff text-orange me-2"></i>Form Pemesanan
+              </h5>
+            </div>
+            <div class="card-body p-4">
+              <form id="form-checkout" onsubmit="prosesCheckout(event)">
+                <div class="mb-3">
+                  <label for="pilih-produk" class="form-label fw-semibold">Pilih Produk</label>
+                  <select id="pilih-produk" class="form-select" onchange="hitungTotalCheckout()" required>
+                    <option value="">-- Pilih Produk --</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="jumlah-beli" class="form-label fw-semibold">Jumlah Beli</label>
+                  <input
+                    type="text"
+                    id="jumlah-beli"
+                    class="form-control"
+                    inputmode="numeric"
+                    maxlength="4"
+                    value="1"
+                    oninput="hanyaAngkaJumlah(this)"
+                    onblur="pastikanJumlahMinimal(this)"
+                    required
+                  >
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="nama-pembeli" class="form-label fw-semibold">Nama Lengkap</label>
+                    <input type="text" id="nama-pembeli" class="form-control" placeholder="Contoh: Budi Santoso" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="no-hp" class="form-label fw-semibold">Nomor HP / WhatsApp</label>
+                    <input
+                      type="tel"
+                      id="no-hp"
+                      class="form-control"
+                      inputmode="numeric"
+                      pattern="[0-9]{10,15}"
+                      maxlength="15"
+                      placeholder="Contoh: 081234567890"
+                      oninput="hanyaAngka(this)"
+                      required
+                    >
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="alamat-pembeli" class="form-label fw-semibold">Alamat Pengiriman</label>
+                  <textarea id="alamat-pembeli" class="form-control" rows="3" placeholder="Masukkan alamat lengkap beserta patokan..." required></textarea>
+                </div>
+
+                <div class="mb-4">
+                  <label for="metode-bayar" class="form-label fw-semibold">Metode Pembayaran</label>
+                  <select id="metode-bayar" class="form-select" required>
+                    <option value="Transfer Bank (BCA / Mandiri)">Transfer Bank (BCA / Mandiri)</option>
+                    <option value="QRIS">QRIS</option>
+                    <option value="E-Wallet (DANA / OVO / GoPay)">E-Wallet (DANA / OVO / GoPay)</option>
+                    <option value="COD (Bayar di Tempat)">COD (Bayar di Tempat)</option>
+                  </select>
+                </div>
+
+                <button type="submit" class="btn btn-orange btn-lg w-100">
+                  <i class="bi bi-check-circle me-2"></i>Buat Pesanan Sekarang
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Preview Produk & Struk -->
+        <div class="col-lg-5">
+          <div class="card border shadow-sm">
+            <div class="card-header bg-white py-3">
+              <h5 class="fw-bold mb-0">
+                <i class="bi bi-box-seam text-orange me-2"></i>Ringkasan Produk
+              </h5>
+            </div>
+            <div class="card-body p-4">
+              <div class="text-center mb-3">
+                <img
+                  id="preview-gambar-checkout"
+                  src="assets/img/mouse.jpg"
+                  onerror="this.src='assets/img/mouse.jpg'"
+                  alt="Preview Produk"
+                  class="img-fluid rounded border w-100"
+                  style="height: 220px; object-fit: cover;"
+                >
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                <span class="text-secondary">Harga Satuan</span>
+                <span id="preview-harga-checkout" class="fw-bold text-dark">Rp 0</span>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                <span class="text-secondary">Ketersediaan</span>
+                <span id="preview-stok-checkout" class="badge bg-light text-dark border">Stok: 0</span>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                <span class="text-secondary">Subtotal</span>
+                <span id="subtotal-harga" class="fw-semibold text-dark">Rp 0</span>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                <span class="text-secondary">Diskon Produk</span>
+                <span id="diskon-harga" class="fw-semibold text-success">- Rp 0</span>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center pt-3">
+                <span class="fw-bold fs-5">Total Bayar</span>
+                <span id="total-harga" class="fw-bold fs-4 text-orange">Rp 0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kotak Struk (Tersembunyi sebelum checkout berhasil) -->
+          <div id="kotak-struk" class="card border-success shadow-sm mt-4 d-none">
+            <div class="card-header bg-success text-white py-3 d-flex align-items-center justify-content-between">
+              <span class="fw-bold">
+                <i class="bi bi-check2-circle me-2"></i>Struk Pesanan Berhasil
+              </span>
+              <span class="badge bg-white text-success">Tersimpan</span>
+            </div>
+            <div class="card-body p-4">
+              <div id="isi-struk" class="small"></div>
+              <div class="d-grid gap-2 mt-3">
+                <a href="produk.html" class="btn btn-outline-orange btn-sm">
+                  <i class="bi bi-arrow-left me-1"></i>Kembali ke Katalog Produk
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer-kontak" class="bg-dark text-white pt-5 pb-3 mt-auto">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="d-flex align-items-center mb-2">
+            <img src="assets/img/logo.svg" alt="Logo RobeTech Aksesoris" width="32" height="32" class="me-2">
+            <span class="fw-bold fs-5">RobeTech <span class="text-orange">Aksesoris</span></span>
+          </div>
+          <p class="text-secondary small mb-2">
+            Toko aksesoris komputer, laptop, dan gadget pilihan dengan harga mahasiswa serta garansi toko terpercaya.
+          </p>
+          <p class="text-secondary small mb-0">
+            <i class="bi bi-clock text-orange me-1"></i>Senin - Sabtu, 09.00 - 21.00 WIB
+          </p>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold text-uppercase small text-orange mb-3">Navigasi</h6>
+          <ul class="list-unstyled small mb-0 d-flex flex-column gap-2">
+            <li><a href="index.html" class="text-secondary text-decoration-none">Beranda</a></li>
+            <li><a href="produk.html" class="text-secondary text-decoration-none">Produk</a></li>
+            <li><a href="tentang.html" class="text-secondary text-decoration-none">Tentang Kami</a></li>
+            <li><a href="kontak.html" class="text-secondary text-decoration-none">Kontak</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h6 class="fw-bold text-uppercase small text-orange mb-3">Kontak &amp; Alamat</h6>
+          <ul class="list-unstyled small text-secondary mb-0 d-flex flex-column gap-2">
+            <li><i class="bi bi-geo-alt text-orange me-2"></i>Jl. Surya Kencana No. 1, Pamulang, Tangerang Selatan</li>
+            <li><i class="bi bi-whatsapp text-orange me-2"></i>0812-3456-7890</li>
+            <li><i class="bi bi-envelope text-orange me-2"></i>cs@robetech.id</li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="text-center small text-secondary">
+        &copy; 2026 RobeTech Aksesoris. Tugas Akhir Pemrograman Web I.
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

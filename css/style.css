@@ -1,0 +1,242 @@
+/* ==========================================================================
+   RobeTech Aksesoris - Custom Stylesheet (Bootstrap 5 Override)
+   Tema: Putih + Oranye (#e85d04), Hover (#c94e03), Soft Tint (#fff4ed)
+   ========================================================================== */
+
+:root {
+  --robetech-orange: #e85d04;
+  --robetech-orange-hover: #c94e03;
+  --robetech-orange-soft: #fff4ed;
+  --robetech-dark: #212529;
+}
+
+body {
+  color: var(--robetech-dark);
+  background-color: #ffffff;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Utilitas Warna Oranye */
+.bg-orange {
+  background-color: var(--robetech-orange) !important;
+  color: #ffffff !important;
+}
+
+.bg-orange-soft {
+  background-color: var(--robetech-orange-soft) !important;
+}
+
+.text-orange {
+  color: var(--robetech-orange) !important;
+}
+
+.border-orange {
+  border-color: var(--robetech-orange) !important;
+}
+
+/* Tombol Oranye */
+.btn-orange {
+  background-color: var(--robetech-orange);
+  border-color: var(--robetech-orange);
+  color: #ffffff;
+  font-weight: 500;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-orange:hover,
+.btn-orange:focus,
+.btn-orange:active {
+  background-color: var(--robetech-orange-hover);
+  border-color: var(--robetech-orange-hover);
+  color: #ffffff;
+}
+
+.btn-outline-orange {
+  background-color: transparent;
+  border-color: var(--robetech-orange);
+  color: var(--robetech-orange);
+  font-weight: 500;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-outline-orange:hover,
+.btn-outline-orange:focus,
+.btn-outline-orange:active {
+  background-color: var(--robetech-orange);
+  border-color: var(--robetech-orange);
+  color: #ffffff;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.navbar .nav-link.active {
+  color: var(--robetech-orange) !important;
+  font-weight: 600;
+}
+
+.nav-minimal {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #343a40;
+  padding-bottom: 4px;
+  border-bottom: 1.5px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-minimal:hover,
+.nav-minimal.active {
+  color: #e85d04 !important;
+  border-bottom-color: #e85d04;
+}
+
+.nav-icon-btn {
+  color: #212529;
+  font-size: 1.1rem;
+  padding: 4px 8px;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.nav-icon-btn:hover {
+  color: #e85d04;
+}
+
+/* Hero Banner */
+.hero-banner {
+  background-color: var(--robetech-orange-soft);
+  border-bottom: 3px solid var(--robetech-orange);
+  padding: 3.5rem 0;
+}
+
+/* Hero Video Banner */
+.hero-video-section {
+  position: relative;
+  height: 85vh;
+  min-height: 480px;
+  overflow: hidden;
+  background-color: #212529;
+}
+
+.hero-video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.28) 55%, rgba(0, 0, 0, 0.18) 100%);
+}
+
+.hero-video-content {
+  position: relative;
+  z-index: 2;
+}
+
+.btn-video-toggle {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Kartu Produk */
+.product-card {
+  border: 1px solid #e9ecef;
+  border-radius: 0.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  background-color: #ffffff;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.08);
+  border-color: #ffd8be;
+}
+
+.product-img {
+  height: 190px;
+  width: 100%;
+  object-fit: cover;
+  border-top-left-radius: calc(0.5rem - 1px);
+  border-top-right-radius: calc(0.5rem - 1px);
+  background-color: #f8f9fa;
+}
+
+/* Preview Gambar Checkout */
+.checkout-preview-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  border: 1px solid #dee2e6;
+}
+
+/* Grid Produk Minimalis & Halaman Detail */
+.product-item {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.product-thumb {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-color: #eaedf0;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.product-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.product-item:hover .product-thumb img {
+  transform: scale(1.03);
+}
+
+.product-discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+}
+
+.product-title-minimal {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #212529;
+  margin-bottom: 4px;
+}
+
+.detail-img-wrap {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  background-color: #eaedf0;
+  overflow: hidden;
+}
+
+.detail-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
