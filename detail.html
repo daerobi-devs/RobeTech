@@ -48,16 +48,21 @@
   <!-- Main Content -->
   <main class="py-5 flex-grow-1">
     <div class="container">
-      <!-- Breadcrumb -->
-      <nav aria-label="breadcrumb" class="mb-4">
-        <ol class="breadcrumb small">
-          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-secondary">Beranda</a></li>
-          <li class="breadcrumb-item"><a href="produk.html" class="text-decoration-none text-secondary">Produk</a></li>
-          <li class="breadcrumb-item active text-dark fw-semibold" aria-current="page">
-            <span id="breadcrumb-nama">Detail Produk</span>
-          </li>
-        </ol>
-      </nav>
+      <!-- Breadcrumb & Kembali -->
+      <div class="d-flex flex-wrap justify-content-between align-items-center mb-4 gap-2">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb small mb-0">
+            <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-secondary">Beranda</a></li>
+            <li class="breadcrumb-item"><a href="produk.html" class="text-decoration-none text-secondary">Produk</a></li>
+            <li class="breadcrumb-item active text-dark fw-semibold" aria-current="page">
+              <span id="breadcrumb-nama">Detail Produk</span>
+            </li>
+          </ol>
+        </nav>
+        <a href="produk.html" class="text-secondary text-decoration-none small">
+          <i class="bi bi-arrow-left me-1"></i>Kembali ke Katalog
+        </a>
+      </div>
 
       <!-- Detail Produk -->
       <div id="detail-produk-container" class="card border shadow-sm mb-5">
@@ -82,9 +87,10 @@
               <hr class="my-3">
               <h6 class="fw-bold">Deskripsi Produk</h6>
               <p id="detail-deskripsi" class="text-secondary mb-4"></p>
-              <div class="d-flex flex-wrap gap-2 mb-4">
-                <a id="btn-beli-detail" href="checkout.html" class="btn btn-orange btn-lg px-4 me-2">Beli Sekarang</a>
-                <a href="produk.html" class="btn btn-outline-secondary btn-lg">Kembali</a>
+              <div class="mb-4">
+                <a id="btn-beli-detail" href="checkout.html" class="btn btn-orange w-100 py-2 fw-semibold">
+                  <i class="bi bi-bag-check me-2"></i>Beli Sekarang
+                </a>
               </div>
               <div class="d-flex flex-wrap gap-3 pt-3 border-top small text-secondary">
                 <span><i class="bi bi-shield-check text-orange me-1"></i>Garansi Toko</span>
