@@ -1,6 +1,6 @@
 # RobeTech Aksesoris
 
-
+Website toko online aksesoris komputer, laptop, dan gadget untuk Tugas Akhir mata kuliah Pemrograman Web I.
 
 ## Fitur Utama
 - Halaman beranda dengan video banner, kategori produk, produk unggulan, promo diskon, testimoni, dan FAQ
@@ -24,7 +24,7 @@
 - JavaScript (DOM, Event, Form Validation, dan `localStorage`)
 
 ## Kelompok 3
-1. Daerobi
+1. Daerobi  24
 2. Hendro
 3. Hikmah
 4. Nasrudin
