@@ -822,6 +822,15 @@ document.addEventListener('DOMContentLoaded', function () {
     tampilProdukUnggulan();
   }
   if (document.getElementById('daftar-produk')) {
+    const params = new URLSearchParams(window.location.search);
+    const kategoriParam = params.get('kategori');
+    const filterEl = document.getElementById('filter-kategori');
+    if (kategoriParam && filterEl) {
+      const adaOpsi = Array.from(filterEl.options).some((opt) => opt.value === kategoriParam);
+      if (adaOpsi) {
+        filterEl.value = kategoriParam;
+      }
+    }
     tampilSemuaProduk();
   }
   if (document.getElementById('detail-produk-container')) {
