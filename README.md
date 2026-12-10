@@ -1,6 +1,6 @@
 # RobeTech Aksesoris
 
-Website toko online aksesoris komputer, laptop, dan gadget untuk Tugas Akhir mata kuliah Pemrograman Web I.
+
 
 ## Fitur Utama
 - Halaman beranda dengan video banner, kategori produk, produk unggulan, promo diskon, testimoni, dan FAQ
