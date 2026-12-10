@@ -197,6 +197,8 @@ body {
   position: relative;
   aspect-ratio: 1 / 1;
   background-color: #eaedf0;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
   overflow: hidden;
   margin-bottom: 12px;
 }
@@ -226,6 +228,33 @@ body {
   text-transform: uppercase;
   color: #212529;
   margin-bottom: 4px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.55em;
+}
+
+.btn-tab-beranda {
+  border: 1px solid #dee2e6;
+  background-color: #ffffff;
+  color: #495057;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  transition: all 0.15s ease;
+}
+
+.btn-tab-beranda:hover {
+  border-color: var(--robetech-orange);
+  color: var(--robetech-orange);
+}
+
+.btn-tab-beranda.active {
+  background-color: var(--robetech-orange);
+  border-color: var(--robetech-orange);
+  color: #ffffff;
 }
 
 .detail-img-wrap {

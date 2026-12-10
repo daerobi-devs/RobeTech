@@ -132,14 +132,23 @@
   <!-- Produk Unggulan -->
   <section class="py-5">
     <div class="container">
-      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-2">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-3 gap-2">
         <div>
           <span class="text-orange fw-semibold small text-uppercase">Katalog Pilihan</span>
           <h2 class="fw-bold mb-0 mt-1">Produk Unggulan</h2>
         </div>
         <a href="produk.html" class="btn btn-outline-orange btn-sm">
-          Lihat Semua <i class="bi bi-arrow-right ms-1"></i>
+          Lihat Semua (16 Produk) <i class="bi bi-arrow-right ms-1"></i>
         </a>
+      </div>
+
+      <div class="d-flex flex-wrap gap-2 mb-4">
+        <button type="button" class="btn-tab-beranda active" onclick="tampilProdukUnggulan('Semua', this)">Semua</button>
+        <button type="button" class="btn-tab-beranda" onclick="tampilProdukUnggulan('Mouse', this)">Mouse</button>
+        <button type="button" class="btn-tab-beranda" onclick="tampilProdukUnggulan('Keyboard', this)">Keyboard</button>
+        <button type="button" class="btn-tab-beranda" onclick="tampilProdukUnggulan('Audio', this)">Audio</button>
+        <button type="button" class="btn-tab-beranda" onclick="tampilProdukUnggulan('Charger & Kabel', this)">Charger &amp; Kabel</button>
+        <button type="button" class="btn-tab-beranda" onclick="tampilProdukUnggulan('Aksesoris Laptop', this)">Aksesoris Laptop</button>
       </div>
 
       <div class="row g-4" id="produk-unggulan">
@@ -172,6 +181,25 @@
             Lihat Semua Produk <i class="bi bi-arrow-right ms-1"></i>
           </a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Diskon Pilihan -->
+  <section class="py-5 bg-light">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-2">
+        <div>
+          <span class="text-orange fw-semibold small text-uppercase">Hemat Hingga 20%</span>
+          <h2 class="fw-bold mb-0 mt-1">Promo Diskon Pilihan</h2>
+        </div>
+        <a href="produk.html" class="btn btn-outline-orange btn-sm">
+          Lihat Semua Promo <i class="bi bi-arrow-right ms-1"></i>
+        </a>
+      </div>
+
+      <div class="row g-4" id="produk-promo">
+        <!-- Dirender oleh tampilProdukPromo() dari js/app.js -->
       </div>
     </div>
   </section>

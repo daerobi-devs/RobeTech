@@ -156,6 +156,150 @@ const PRODUK_DEFAULT = [
       'Isi Paket': '1x USB-C Hub 6-in-1, Panduan Singkat',
       'Garansi': 'Garansi Toko 6 Bulan'
     }
+  },
+  {
+    id: 9,
+    nama: 'Mouse Gaming Kabel Ringan 6400 DPI',
+    kategori: 'Mouse',
+    harga: 165000,
+    diskon: 15,
+    stok: 14,
+    gambar: 'assets/img/mouse-gaming.jpg',
+    deskripsi: 'Mouse gaming kabel braided dengan sensor presisi hingga 6400 DPI, bobot ringan, dan desain ergonomis.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech G200 Pulse',
+      'Konektivitas': 'Kabel USB Braided 1.8m',
+      'Fitur Utama': 'Sensor Optik 800-6400 DPI, 6 Tombol Responsif',
+      'Kompatibilitas': 'Windows, macOS, Linux',
+      'Isi Paket': '1x Mouse Gaming, Buku Panduan',
+      'Garansi': 'Garansi Toko 6 Bulan'
+    }
+  },
+  {
+    id: 10,
+    nama: 'Keyboard Wireless Slim Compact',
+    kategori: 'Keyboard',
+    harga: 245000,
+    diskon: 0,
+    stok: 12,
+    gambar: 'assets/img/keyboard-slim.jpg',
+    deskripsi: 'Keyboard wireless tipis dengan tombol scissor-switch yang senyap, ringan dibawa kuliah atau kerja di kafe.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech SlimKey S1',
+      'Konektivitas': 'Dual Mode Bluetooth 5.0 & 2.4GHz',
+      'Fitur Utama': 'Desain Ultra-Slim, Baterai Isi Ulang Type-C',
+      'Kompatibilitas': 'Windows, macOS, iPadOS, Android',
+      'Isi Paket': '1x Keyboard Slim, Kabel Type-C, Receiver USB',
+      'Garansi': 'Garansi Toko 6 Bulan'
+    }
+  },
+  {
+    id: 11,
+    nama: 'TWS Earbuds Wireless Low Latency',
+    kategori: 'Audio',
+    harga: 195000,
+    diskon: 20,
+    stok: 22,
+    gambar: 'assets/img/tws-earbuds.jpg',
+    deskripsi: 'Earbuds wireless Bluetooth 5.3 dengan suara bass jernih, mode low latency, dan charging case ringkas.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech Pods Air',
+      'Konektivitas': 'Bluetooth 5.3 (Jarak hingga 10m)',
+      'Fitur Utama': 'Touch Control, Baterai Case 24 Jam, ENC Mic',
+      'Kompatibilitas': 'Android, iOS, Laptop Bluetooth',
+      'Isi Paket': '1x TWS + Case, Kabel Type-C, Eartips S/M/L',
+      'Garansi': 'Garansi Toko 6 Bulan'
+    }
+  },
+  {
+    id: 12,
+    nama: 'Speaker Bluetooth Desktop Mini',
+    kategori: 'Audio',
+    harga: 175000,
+    diskon: 10,
+    stok: 9,
+    gambar: 'assets/img/speaker-mini.jpg',
+    deskripsi: 'Speaker meja ringkas dengan suara stereo bertenaga untuk mendengarkan musik, film, dan rapat online.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech SoundCube Mini',
+      'Konektivitas': 'Bluetooth 5.1 & AUX 3.5mm',
+      'Fitur Utama': 'Driver 5W Full-Range, Baterai Tahan 8 Jam',
+      'Kompatibilitas': 'Laptop, PC, Smartphone, Tablet',
+      'Isi Paket': '1x Speaker Mini, Kabel Charge Type-C, Kabel AUX',
+      'Garansi': 'Garansi Toko 6 Bulan'
+    }
+  },
+  {
+    id: 13,
+    nama: 'Charger GaN 65W Dual USB-C Fast Charging',
+    kategori: 'Charger & Kabel',
+    harga: 215000,
+    diskon: 15,
+    stok: 16,
+    gambar: 'assets/img/charger-gan.jpg',
+    deskripsi: 'Kepala charger teknologi GaN 65W ringkas dengan 2 port USB-C untuk mengisi daya laptop dan HP bersamaan.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech GaN 65W Pro',
+      'Konektivitas': '2x Port USB-C Power Delivery + 1x USB-A',
+      'Fitur Utama': 'Output Maksimal 65W, Proteksi Overheat',
+      'Kompatibilitas': 'Laptop USB-C, MacBook, iPhone, Android',
+      'Isi Paket': '1x Adapter Charger GaN 65W',
+      'Garansi': 'Garansi Toko 1 Tahun'
+    }
+  },
+  {
+    id: 14,
+    nama: 'Sleeve Tas Laptop 14 Inch Anti Air',
+    kategori: 'Aksesoris Laptop',
+    harga: 125000,
+    diskon: 0,
+    stok: 20,
+    gambar: 'assets/img/laptop-sleeve.jpg',
+    deskripsi: 'Tas sleeve laptop 14 inch berbahan tahan cipratan air dengan busa pelindung lembut dan kantong tambahan.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech Sleeve 14',
+      'Konektivitas': 'Kompartemen Utama + Saku Resleting Depan',
+      'Fitur Utama': 'Lapisan Microfiber Lembut & Bahan Water-Resistant',
+      'Kompatibilitas': 'Laptop / Ultrabook ukuran 13 - 14.2 inch',
+      'Isi Paket': '1x Laptop Sleeve 14 Inch',
+      'Garansi': 'Garansi Toko 3 Bulan'
+    }
+  },
+  {
+    id: 15,
+    nama: 'Webcam Full HD 1080p Autofocus',
+    kategori: 'Aksesoris Laptop',
+    harga: 235000,
+    diskon: 10,
+    stok: 11,
+    gambar: 'assets/img/webcam-hd.jpg',
+    deskripsi: 'Webcam jernih resolusi Full HD 1080p dengan mikrofon internal dan klip fleksibel untuk kuliah atau meeting online.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech Cam 1080p',
+      'Konektivitas': 'USB 2.0 Plug & Play (Tanpa Driver)',
+      'Fitur Utama': 'Resolusi 1080p 30fps, Built-in Noise Reduction Mic',
+      'Kompatibilitas': 'Windows, macOS, Zoom, Google Meet, OBS',
+      'Isi Paket': '1x Webcam 1080p, Penutup Privasi Lensa',
+      'Garansi': 'Garansi Toko 6 Bulan'
+    }
+  },
+  {
+    id: 16,
+    nama: 'Cooling Pad Laptop Dual Fan Silent',
+    kategori: 'Aksesoris Laptop',
+    harga: 140000,
+    diskon: 20,
+    stok: 15,
+    gambar: 'assets/img/cooling-pad.jpg',
+    deskripsi: 'Alas pendingin laptop dengan 2 kipas besar senyap dan penampang jaring besi untuk menjaga suhu tetap stabil.',
+    spesifikasi: {
+      'Merek / Seri': 'RobeTech CoolPad D2',
+      'Konektivitas': 'USB Powered (Tersedia Port USB Pass-Through)',
+      'Fitur Utama': '2x Kipas 120mm Senyap, 2 Tingkat Kemiringan',
+      'Kompatibilitas': 'Laptop ukuran 12 - 15.6 inch',
+      'Isi Paket': '1x Cooling Pad, 1x Kabel USB Male-to-Male',
+      'Garansi': 'Garansi Toko 6 Bulan'
+    }
   }
 ];
 
@@ -184,7 +328,7 @@ function ambilDataProduk() {
     const parsed = JSON.parse(dataTersimpan);
     if (!Array.isArray(parsed)) return [];
     // Pastikan data lama yang belum memiliki field diskon/spesifikasi tetap kompatibel
-    return parsed.map((item) => {
+    const hasil = parsed.map((item) => {
       const bawaan = PRODUK_DEFAULT.find((d) => String(d.id) === String(item.id));
       const diskonFinal = item.diskon !== undefined ? item.diskon : (bawaan ? bawaan.diskon : 0);
       const spesifikasiFinal = item.spesifikasi || (bawaan ? bawaan.spesifikasi : {
@@ -200,6 +344,21 @@ function ambilDataProduk() {
         spesifikasi: spesifikasiFinal
       };
     });
+
+    // Tambahkan produk bawaan baru yang belum ada di localStorage pengguna
+    let adaTambahan = false;
+    PRODUK_DEFAULT.forEach((bawaan) => {
+      const sudahAda = hasil.some((item) => String(item.id) === String(bawaan.id));
+      if (!sudahAda) {
+        hasil.push({ ...bawaan });
+        adaTambahan = true;
+      }
+    });
+    if (adaTambahan) {
+      simpanDataProduk(hasil);
+    }
+
+    return hasil;
   } catch (e) {
     return [];
   }
@@ -466,17 +625,45 @@ function toggleHeroVideo() {
    Halaman Beranda & Katalog Produk
    ========================================================================== */
 
-function tampilProdukUnggulan() {
+function tampilProdukUnggulan(kategori = 'Semua', btnEl = null) {
   const wadah = document.getElementById('produk-unggulan');
   if (!wadah) return;
 
-  const daftarProduk = ambilDataProduk().slice(0, 4);
+  if (btnEl) {
+    const semuaTab = document.querySelectorAll('.btn-tab-beranda');
+    semuaTab.forEach((btn) => btn.classList.remove('active'));
+    btnEl.classList.add('active');
+  }
+
+  const semuaProduk = ambilDataProduk();
+  const hasilFilter = kategori === 'Semua'
+    ? semuaProduk
+    : semuaProduk.filter((item) => item.kategori === kategori);
+
+  const daftarProduk = hasilFilter.slice(0, 8);
   if (daftarProduk.length === 0) {
-    wadah.innerHTML = '<div class="col-12 text-center text-muted py-4">Belum ada produk tersedia.</div>';
+    wadah.innerHTML = '<div class="col-12 text-center text-muted py-4">Belum ada produk pada kategori ini.</div>';
     return;
   }
 
   wadah.innerHTML = daftarProduk.map(buatKartuProdukHTML).join('');
+}
+
+function tampilProdukPromo() {
+  const wadah = document.getElementById('produk-promo');
+  if (!wadah) return;
+
+  const daftarPromo = ambilDataProduk()
+    .filter((item) => Number(item.diskon) > 0)
+    .sort((a, b) => Number(b.diskon) - Number(a.diskon))
+    .slice(0, 4);
+
+  if (daftarPromo.length === 0) {
+    wadah.innerHTML = '<div class="col-12 text-center text-muted py-4">Belum ada produk promo saat ini.</div>';
+    return;
+  }
+
+  wadah.innerHTML = daftarPromo.map(buatKartuProdukHTML).join('');
 }
 
 function tampilSemuaProduk() {
@@ -820,6 +1007,9 @@ function kirimPesanKontak(event) {
 document.addEventListener('DOMContentLoaded', function () {
   if (document.getElementById('produk-unggulan')) {
     tampilProdukUnggulan();
+  }
+  if (document.getElementById('produk-promo')) {
+    tampilProdukPromo();
   }
   if (document.getElementById('daftar-produk')) {
     const params = new URLSearchParams(window.location.search);
