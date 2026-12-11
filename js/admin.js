@@ -28,7 +28,7 @@ function prosesLogin(event) {
       }
     );
   } else {
-    tampilModalInfo('Login Gagal', 'Username atau password salah! Gunakan <code>admin</code> / <code>1234</code>.', 'error');
+    tampilModalInfo('Login Gagal', 'Username atau password salah! Silakan periksa kembali.', 'error');
   }
 }
 
