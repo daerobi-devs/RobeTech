@@ -15,7 +15,7 @@ function prosesLogin(event) {
   const username = document.getElementById('username')?.value.trim();
   const password = document.getElementById('password')?.value.trim();
 
-  if (username === 'admin' && password === '1234') {
+  if (username === 'admin' && password === '12345') {
     localStorage.setItem(KEY_ADMIN_LOGIN, 'true');
     tampilModalInfo(
       'Login Berhasil',
