@@ -17,7 +17,7 @@ Website toko online aksesoris komputer, laptop, dan gadget untuk Tugas Akhir mat
 - `tentang.html` - Tentang toko
 - `kontak.html` - Kontak & kirim pesan
 
-## Teknologi yang Digunakan
+## Teknologi yang Digunaka
 - HTML5
 - CSS3
 - Bootstrap 5.3 & Bootstrap Icons
@@ -27,4 +27,5 @@ Website toko online aksesoris komputer, laptop, dan gadget untuk Tugas Akhir mat
 1. Daerobi  24
 2. Hendro
 3. Hikmah
-4. Nasrudin
+4. Nasrudin acuy 
+
